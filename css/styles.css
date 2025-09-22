@@ -1,0 +1,39 @@
+* {
+  box-sizing: border-box;
+}
+
+h1 {
+  color: blue;
+  background-color: pink;
+}
+body {
+  font-family: monospace;
+  color: green;
+}
+
+h2 {
+  color: green;
+  font-size: 1.3em;
+  text-align: right;
+}
+
+.introduction {
+  font-style: italic;
+}
+section .center {
+  text-align: center;
+}
+
+p {
+  border: 3px solid green;
+  padding: 20px;
+  margin: 50px;
+  border-radius: 10px;
+  font-size: 18px;
+}
+h2:hover {
+  color: pink;
+}
+.blue {
+  color: blue;
+}
